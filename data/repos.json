@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T15:17:01.436Z",
+  "generatedAt": "2026-12-09T17:43:53.672Z",
   "username": "yairstein2002-afk",
   "profile": {
     "login": "yairstein2002-afk",
@@ -43,14 +43,14 @@
       "topics": [],
       "stars": 0,
       "forks": 0,
-      "size": 45,
+      "size": 46,
       "fork": false,
       "archived": false,
       "defaultBranch": "main",
       "license": null,
       "createdAt": "2026-12-01T13:40:21Z",
       "updatedAt": "2026-12-01T13:41:29Z",
-      "pushedAt": "2026-12-07T14:52:17Z",
+      "pushedAt": "2026-12-08T15:17:02Z",
       "ogImageUrl": "https://opengraph.githubassets.com/1/yairstein2002-afk/yair-portfolio",
       "release": null,
       "platform": "web"
