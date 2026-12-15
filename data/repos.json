@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-13T18:54:59.530Z",
-  "username": "yairstein2002-afk",
+  "generatedAt": "2026-12-15T17:27:20.366Z",
+  "username": "yair-stein",
   "profile": {
-    "login": "yairstein2002-afk",
+    "login": "yair-stein",
     "name": "Yair Stein",
     "avatarUrl": "https://avatars.githubusercontent.com/u/258483860?v=4",
     "bio": "Practical Software Engineer | Java, PHP, JavaScript, SQL",
     "location": "Israel ",
     "blog": "https://yair-portfolio-navy.vercel.app",
-    "htmlUrl": "https://github.com/yairstein2002-afk",
+    "htmlUrl": "https://github.com/yair-stein",
     "publicRepos": 5,
     "followers": 1,
     "following": 0,
@@ -16,11 +16,141 @@
   },
   "repos": [
     {
+      "id": 1161766085,
+      "name": "RecipeMaster",
+      "fullName": "yair-stein/RecipeMaster",
+      "description": "Full-stack recipe and video management web application built with PHP 8, PDO, and normalized MySQL (3NF), featuring Google OAuth 2.0, RBAC, community chat, and shopping list tools.",
+      "htmlUrl": "https://github.com/yair-stein/RecipeMaster",
+      "homepage": "https://yair-recipes.infinityfreeapp.com",
+      "language": "PHP",
+      "languages": [
+        {
+          "name": "PHP",
+          "bytes": 202869,
+          "percent": 96.2
+        },
+        {
+          "name": "HTML",
+          "bytes": 7954,
+          "percent": 3.8
+        }
+      ],
+      "topics": [
+        "css3",
+        "full-stack",
+        "google-oauth",
+        "html5",
+        "mysql",
+        "oauth2",
+        "pdo",
+        "php",
+        "rbac",
+        "recipe-management",
+        "recipes",
+        "vanilla-javascript"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "size": 385,
+      "fork": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "license": null,
+      "createdAt": "2026-02-19T13:49:40Z",
+      "updatedAt": "2026-12-15T09:22:17Z",
+      "pushedAt": "2026-12-15T06:24:01Z",
+      "ogImageUrl": "https://opengraph.githubassets.com/1/yair-stein/RecipeMaster",
+      "release": null,
+      "platform": "web"
+    },
+    {
+      "id": 1146837616,
+      "name": "tasks-app",
+      "fullName": "yair-stein/tasks-app",
+      "description": "Task, list, and note management web application built with HTML5, CSS3, and Vanilla JavaScript.",
+      "htmlUrl": "https://github.com/yair-stein/tasks-app",
+      "homepage": "https://personal-manager-yair.web.app/index.html",
+      "language": "JavaScript",
+      "languages": [
+        {
+          "name": "JavaScript",
+          "bytes": 30155,
+          "percent": 47.4
+        },
+        {
+          "name": "HTML",
+          "bytes": 23562,
+          "percent": 37.1
+        },
+        {
+          "name": "CSS",
+          "bytes": 9877,
+          "percent": 15.5
+        }
+      ],
+      "topics": [
+        "css3",
+        "html5",
+        "javascript",
+        "notes-app",
+        "task-manager",
+        "todo"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "size": 27,
+      "fork": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "license": null,
+      "createdAt": "2026-01-31T19:01:37Z",
+      "updatedAt": "2026-12-15T09:13:29Z",
+      "pushedAt": "2026-12-15T09:14:44Z",
+      "ogImageUrl": "https://opengraph.githubassets.com/1/yair-stein/tasks-app",
+      "release": null,
+      "platform": "web"
+    },
+    {
+      "id": 1222270673,
+      "name": "phone-pro",
+      "fullName": "yair-stein/phone-pro",
+      "description": "Android contact manager in Java: save contacts with tags and addresses, live search by partial name, number, address, tag or reminder, call, SMS, email, WhatsApp, Waze, and reminders. Course project.",
+      "htmlUrl": "https://github.com/yair-stein/phone-pro",
+      "homepage": null,
+      "language": "Java",
+      "languages": [
+        {
+          "name": "Java",
+          "bytes": 17260,
+          "percent": 100
+        }
+      ],
+      "topics": [
+        "android",
+        "android-studio",
+        "contact-manager",
+        "java"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "size": 5471,
+      "fork": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "license": null,
+      "createdAt": "2026-04-27T07:47:31Z",
+      "updatedAt": "2026-12-15T07:42:02Z",
+      "pushedAt": "2026-12-15T07:52:33Z",
+      "ogImageUrl": "https://opengraph.githubassets.com/1/yair-stein/phone-pro",
+      "release": null,
+      "platform": "android"
+    },
+    {
       "id": 1479366271,
       "name": "yair-portfolio",
-      "fullName": "yairstein2002-afk/yair-portfolio",
+      "fullName": "yair-stein/yair-portfolio",
       "description": "Developer Portfolio — Android Studio & Web Projects (synced with GitHub Actions)",
-      "htmlUrl": "https://github.com/yairstein2002-afk/yair-portfolio",
+      "htmlUrl": "https://github.com/yair-stein/yair-portfolio",
       "homepage": "https://yair-portfolio-navy.vercel.app",
       "language": "JavaScript",
       "languages": [
@@ -43,24 +173,24 @@
       "topics": [],
       "stars": 0,
       "forks": 0,
-      "size": 49,
+      "size": 53,
       "fork": false,
       "archived": false,
       "defaultBranch": "main",
       "license": null,
       "createdAt": "2026-12-01T13:40:21Z",
       "updatedAt": "2026-12-01T13:41:29Z",
-      "pushedAt": "2026-12-12T19:23:19Z",
-      "ogImageUrl": "https://opengraph.githubassets.com/1/yairstein2002-afk/yair-portfolio",
+      "pushedAt": "2026-12-15T09:28:07Z",
+      "ogImageUrl": "https://opengraph.githubassets.com/1/yair-stein/yair-portfolio",
       "release": null,
       "platform": "web"
     },
     {
       "id": 1298892297,
       "name": "british-english-vault",
-      "fullName": "yairstein2002-afk/british-english-vault",
+      "fullName": "yair-stein/british-english-vault",
       "description": "",
-      "htmlUrl": "https://github.com/yairstein2002-afk/british-english-vault",
+      "htmlUrl": "https://github.com/yair-stein/british-english-vault",
       "homepage": "https://british-english-vault.vercel.app",
       "language": "JavaScript",
       "languages": [
@@ -91,114 +221,9 @@
       "createdAt": "2026-07-13T05:15:41Z",
       "updatedAt": "2026-10-31T20:08:18Z",
       "pushedAt": "2026-11-25T09:42:10Z",
-      "ogImageUrl": "https://opengraph.githubassets.com/1/yairstein2002-afk/british-english-vault",
+      "ogImageUrl": "https://opengraph.githubassets.com/1/yair-stein/british-english-vault",
       "release": null,
       "platform": "web"
-    },
-    {
-      "id": 1161766085,
-      "name": "RecipeMaster",
-      "fullName": "yairstein2002-afk/RecipeMaster",
-      "description": "מערכת לניהול מתכונים וסרטונים מבוססת PHP ו-MySQL.",
-      "htmlUrl": "https://github.com/yairstein2002-afk/RecipeMaster",
-      "homepage": "https://recipe-master-nu.vercel.app",
-      "language": "PHP",
-      "languages": [
-        {
-          "name": "PHP",
-          "bytes": 202869,
-          "percent": 96.2
-        },
-        {
-          "name": "HTML",
-          "bytes": 7954,
-          "percent": 3.8
-        }
-      ],
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "size": 382,
-      "fork": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "license": null,
-      "createdAt": "2026-02-19T13:49:40Z",
-      "updatedAt": "2026-10-26T15:34:36Z",
-      "pushedAt": "2026-10-26T15:34:32Z",
-      "ogImageUrl": "https://opengraph.githubassets.com/1/yairstein2002-afk/RecipeMaster",
-      "release": null,
-      "platform": "web"
-    },
-    {
-      "id": 1146837616,
-      "name": "tasks-app",
-      "fullName": "yairstein2002-afk/tasks-app",
-      "description": "",
-      "htmlUrl": "https://github.com/yairstein2002-afk/tasks-app",
-      "homepage": "https://tasks-app-three-ebon.vercel.app",
-      "language": "JavaScript",
-      "languages": [
-        {
-          "name": "JavaScript",
-          "bytes": 30155,
-          "percent": 47.4
-        },
-        {
-          "name": "HTML",
-          "bytes": 23562,
-          "percent": 37.1
-        },
-        {
-          "name": "CSS",
-          "bytes": 9877,
-          "percent": 15.5
-        }
-      ],
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "size": 25,
-      "fork": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "license": null,
-      "createdAt": "2026-01-31T19:01:37Z",
-      "updatedAt": "2026-07-06T12:48:05Z",
-      "pushedAt": "2026-01-31T19:03:57Z",
-      "ogImageUrl": "https://opengraph.githubassets.com/1/yairstein2002-afk/tasks-app",
-      "release": null,
-      "platform": "web"
-    },
-    {
-      "id": 1222270673,
-      "name": "phone-pro",
-      "fullName": "yairstein2002-afk/phone-pro",
-      "description": "An advanced contact manager app using Java and SharedPreferences",
-      "htmlUrl": "https://github.com/yairstein2002-afk/phone-pro",
-      "homepage": null,
-      "language": "Java",
-      "languages": [
-        {
-          "name": "Java",
-          "bytes": 17260,
-          "percent": 100
-        }
-      ],
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "size": 32,
-      "fork": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "license": null,
-      "createdAt": "2026-04-27T07:47:31Z",
-      "updatedAt": "2026-05-14T13:38:08Z",
-      "pushedAt": "2026-05-14T13:38:03Z",
-      "ogImageUrl": "https://opengraph.githubassets.com/1/yairstein2002-afk/phone-pro",
-      "release": null,
-      "platform": "android"
     }
   ]
 }

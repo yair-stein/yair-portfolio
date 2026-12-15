@@ -8,7 +8,7 @@
  *
  * Usage:
  *   node scripts/fetch-github.mjs
- *   GITHUB_USERNAME=yairstein2002-afk GITHUB_TOKEN=ghp_... node scripts/fetch-github.mjs
+ *   GITHUB_USERNAME=yair-stein GITHUB_TOKEN=ghp_... node scripts/fetch-github.mjs
  */
 
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
@@ -33,7 +33,7 @@ async function resolveUsername() {
   } catch {
     // config.js may not exist yet
   }
-  return 'yairstein2002-afk';
+  return 'yair-stein';
 }
 
 function getHeaders() {
