@@ -1,36 +1,29 @@
-# פורטפוליו פרויקטים — יאיר שטיין (`yairstein2002-afk`)
+# Developer Portfolio — Yair Stein (`yair-stein`)
 
-אתר פורטפוליו סטטי, מהיר ודו-לשוני (עברית RTL / אנגלית LTR) המציג את כל הפרויקטים שלך מ-GitHub, כולל תצוגה ייעודית לאפליקציית האנדרואיד (`phone-pro`) עם מסגרת טלפון, הורדת APK אוטומטית ו-QR Code.
+A fast, static bilingual (English LTR / Hebrew RTL) developer portfolio showcasing public GitHub projects, complete with a dedicated phone-frame showcase for the `phone-pro` Android app, automatic APK download links, and QR code generation.
 
-## איך זה עובד
-* **בלי מגבלות GitHub API:** ה-GitHub Action (`.github/workflows/update.yml`) מריץ פעם ביום ובכל `push` את `scripts/fetch-github.mjs`, שולף את כל הריפוז הציבוריים, אחוזי השפות וה-Releases האחרונים, ושומר הכול ב-`data/repos.json`.
-* **שליטה קלה מקובץ אחד:** כל ההגדרות האישיות נמצאות ב-`config.js`.
+## How It Works
+- **Avoiding GitHub API Rate Limits:** A scheduled and push-triggered GitHub Action (`.github/workflows/update.yml`) runs `scripts/fetch-github.mjs` to fetch public repositories, language breakdowns, and latest releases, storing the aggregated data in `data/repos.json`.
+- **Centralized Configuration:** Personal settings and project overrides are managed in `config.js`.
 
-## התאמה אישית מהירה (`config.js`)
-1. **מייל ולינקדאין:** עדכן את `linkedin`, `emailUser` ו-`emailDomain` תחת `CONFIG.profile.links`.
-2. **צילומי מסך לאפליקציית ה-Android (`phone-pro`):**
-   * שים את צילומי המסך (PNG/JPG/WebP) בתיקייה `assets/screenshots/`.
-   * הוסף את הנתיבים שלהם תחת `repoOverrides['phone-pro'].screenshots` ב-`config.js`.
-3. **כפתור הורדת APK + QR אוטומטי:**
-   * היכנס לריפו `phone-pro` ב-GitHub → **Releases** → **Create a new release**.
-   * צרף קובץ `.apk` ופרסם.
-   * בסנכרון הבא (או בהרצה ידנית של `node scripts/fetch-github.mjs` / כפתור `Run workflow` ב-Actions), כפתור הורדת ה-APK, מספר הגרסה, משקל הקובץ וה-QR Code יופיעו באתר אוטומטית.
+## Quick Customization (`config.js`)
+1. **Email & LinkedIn:** Update `linkedin`, `emailUser`, and `emailDomain` under `CONFIG.profile.links`.
+2. **Android App (`phone-pro`) Screenshots:**
+   - Place screenshot files (PNG/JPG/WebP) in `assets/screenshots/`.
+   - Add their paths under `repoOverrides['phone-pro'].screenshots` in `config.js`.
+3. **Automatic APK Download + QR Code:**
+   - Open the `phone-pro` repository on GitHub → **Releases** → **Create a new release**.
+   - Attach the `.apk` file and publish the release.
+   - On the next sync (or after running `node scripts/fetch-github.mjs` locally / **Run workflow** in GitHub Actions), the APK download button, version tag, file size, and QR code appear automatically on the site.
 
-## הרצה מקומית
-מכיוון שהאתר משתמש ב-ES Modules וב-`fetch('./data/repos.json')`, יש להריץ אותו דרך שרת מקומי (לא פתיחת קובץ `file://` ישירה):
+## Local Development
+Because the site uses ES Modules and `fetch('./data/repos.json')`, serve it through a local HTTP server rather than opening `file://` directly:
 
 ```bash
-# עדכון נתונים מ-GitHub (אופציונלי — data/repos.json כבר קיים)
+# Optional: refresh repository data from GitHub (data/repos.json is already present)
 node scripts/fetch-github.mjs
 
-# הפעלת שרת מקומי
+# Start a local server
 npx serve .
-# או עם Python:
+# Or with Python:
 python -m http.server 8080
-```
-
-## העלאה ל-GitHub Pages (בחינם)
-1. צור ריפו ציבורי חדש ב-GitHub בשם `yairstein2002-afk.github.io` (כך שהכתובת שלך תהיה `https://yairstein2002-afk.github.io/`).
-2. דחוף את כל קבצי התיקייה אל ענף `main`.
-3. ב-GitHub: היכנס ל-**Settings → Pages**, בחר **Deploy from a branch** → `main` → `/ (root)` ושמור.
-4. ב-**Settings → Actions → General → Workflow permissions**, ודא שמסומן **Read and write permissions** כדי שה-Action היומי יוכל לעדכן את `data/repos.json`.
