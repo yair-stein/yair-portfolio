@@ -299,7 +299,7 @@ export const CONFIG = {
         he: 'בנויה מדפי HTML5 ייעודיים (`add_task`, `view_tasks`, `add_list`, `view_lists`, `add_note`, `view_notes`) עם קבצי לוגיקה ב-Vanilla JavaScript לרינדור DOM, סינון קטגוריות, חישוב סטטיסטיקות וניהול מצב ב-`localStorage`.',
       },
       topics: ['javascript', 'html5', 'css3', 'task-manager', 'frontend'],
-      screenshots: [],
+      screenshots: ['./assets/screenshots/tasks-app.png'],
       demoUrl: 'https://personal-manager-yair.web.app/index.html',
     },
   },
