@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T10:50:56.403Z",
+  "generatedAt": "2026-12-18T10:24:44.091Z",
   "username": "yair-stein",
   "profile": {
     "login": "yair-stein",
@@ -211,7 +211,7 @@
       "languages": [
         {
           "name": "JavaScript",
-          "bytes": 114023,
+          "bytes": 114059,
           "percent": 70.8
         },
         {
@@ -228,14 +228,14 @@
       "topics": [],
       "stars": 0,
       "forks": 0,
-      "size": 398,
+      "size": 508,
       "fork": false,
       "archived": false,
       "defaultBranch": "main",
       "license": null,
       "createdAt": "2026-12-01T13:40:21Z",
       "updatedAt": "2026-12-01T13:41:29Z",
-      "pushedAt": "2026-12-17T09:57:12Z",
+      "pushedAt": "2026-12-17T10:50:57Z",
       "ogImageUrl": "https://opengraph.githubassets.com/1/yair-stein/yair-portfolio",
       "release": null,
       "platform": "web"
